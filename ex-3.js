@@ -33,3 +33,15 @@ let getJohnOrders = () => {
 };
 
 // Start coding here
+let displayProfile = (data) => {
+  console.log(data)
+}
+
+let displayOrders = (order) => {
+  console.log(order);
+}
+
+getJohnProfile()
+.then(displayProfile)
+.then(getJohnOrders)
+.then(displayOrders)

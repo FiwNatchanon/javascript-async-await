@@ -12,3 +12,13 @@ let getJohnProfile = () => {
   });
 };
 // Start coding here
+const displayUserProfile = async () => {
+  try {
+    const displayProfile = await getJohnProfile();
+    console.log(displayProfile);
+  } catch (error) {
+    console.log(error);
+  }
+}
+
+displayUserProfile()
