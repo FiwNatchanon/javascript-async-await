@@ -13,3 +13,8 @@ let getJohnProfile = () => {
 };
 
 // Start coding here
+function getFail (data) {
+  console.log(data);
+};
+
+getJohnProfile().catch(getFail)

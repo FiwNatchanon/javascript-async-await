@@ -14,3 +14,8 @@ let getJohnProfile = () => {
   });
 };
 // Start coding here
+function getSuccess (data) {
+  console.log(data);
+};
+
+getJohnProfile().then(getSuccess)

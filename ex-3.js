@@ -33,3 +33,15 @@ let getJohnOrders = () => {
 };
 
 // Start coding here
+function getSuccess (data) {
+  console.log(data);
+};
+
+function orderSuccess (data) {
+  console.log(data);
+};
+
+getJohnProfile()
+.then(getSuccess)
+.then(getJohnOrders)
+.then(orderSuccess)
